@@ -1,0 +1,14 @@
+C:\Users\richa\Documents\Projetos\parallelism\bin\Debug\net10.0\parallelism.exe
+C:\Users\richa\Documents\Projetos\parallelism\bin\Debug\net10.0\parallelism.deps.json
+C:\Users\richa\Documents\Projetos\parallelism\bin\Debug\net10.0\parallelism.runtimeconfig.json
+C:\Users\richa\Documents\Projetos\parallelism\bin\Debug\net10.0\parallelism.dll
+C:\Users\richa\Documents\Projetos\parallelism\bin\Debug\net10.0\parallelism.pdb
+C:\Users\richa\Documents\Projetos\parallelism\obj\Debug\net10.0\parallelism.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\richa\Documents\Projetos\parallelism\obj\Debug\net10.0\parallelism.AssemblyInfoInputs.cache
+C:\Users\richa\Documents\Projetos\parallelism\obj\Debug\net10.0\parallelism.AssemblyInfo.cs
+C:\Users\richa\Documents\Projetos\parallelism\obj\Debug\net10.0\parallelism.csproj.CoreCompileInputs.cache
+C:\Users\richa\Documents\Projetos\parallelism\obj\Debug\net10.0\parallelism.dll
+C:\Users\richa\Documents\Projetos\parallelism\obj\Debug\net10.0\refint\parallelism.dll
+C:\Users\richa\Documents\Projetos\parallelism\obj\Debug\net10.0\parallelism.pdb
+C:\Users\richa\Documents\Projetos\parallelism\obj\Debug\net10.0\parallelism.genruntimeconfig.cache
+C:\Users\richa\Documents\Projetos\parallelism\obj\Debug\net10.0\ref\parallelism.dll
